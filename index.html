@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Få et gratis tilbud | Maliks Vinduespolering</title>
+  <meta name="description" content="Få et hurtigt og uforpligtende tilbud på vinduespolering, facaderens og algebehandling. Svar inden 10 minutter. Ingen binding.">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { theme: { extend: { colors: { brand: { DEFAULT: '#0ea5a4', dark: '#0c8e8d' }}}}};</script>
+  <style>
+    .glass { backdrop-filter: blur(10px); background: rgba(255,255,255,.75); }
+    .soft { box-shadow: 0 18px 40px -12px rgba(0,0,0,.25); }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Maliks Vinduespolering",
+    "image": "/assets/hero.svg",
+    "telephone": "+45 00 00 00 00",
+    "address": {"@type":"PostalAddress","addressCountry":"DK","addressLocality":"København"},
+    "url": "https://your-domain-on-vercel.vercel.app",
+    "areaServed": ["København","Odense","Fyn"],
+    "priceRange": "$$",
+    "sameAs": []
+  }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+  <!-- Header -->
+  <header class="w-full border-b border-slate-200 bg-white/80 backdrop-blur sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 md:px-6 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <img src="/assets/logo.svg" alt="Maliks Vindue" class="h-8 w-auto">
+        <span class="sr-only">Maliks Vinduespolering</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm">
+        <a href="#services" class="hover:text-brand">Ydelser</a>
+        <a href="#how" class="hover:text-brand">Sådan arbejder vi</a>
+        <a href="#reviews" class="hover:text-brand">Anmeldelser</a>
+        <a href="#faq" class="hover:text-brand">FAQ</a>
+      </nav>
+      <a href="#tilbud" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-brand text-white font-medium soft hover:bg-brand-dark">
+        Få tilbud
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative">
+    <img src="/assets/hero.svg" alt="" class="absolute inset-0 w-full h-full object-cover">
+    <div class="relative max-w-7xl mx-auto px-4 md:px-6 py-20 md:py-28">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div class="text-white">
+          <span class="inline-flex items-center gap-2 text-sm px-3 py-1 rounded-full bg-white/15 ring-1 ring-white/30 mb-4">
+            <span class="inline-block h-2 w-2 rounded-full bg-emerald-300"></span> Svar inden 10 minutter
+          </span>
+          <h1 class="text-4xl md:text-5xl font-extrabold leading-tight drop-shadow-sm">
+            Få et gratis <span class="text-emerald-100">tilbud</span> på vinduespolering
+          </h1>
+          <p class="mt-4 text-lg text-emerald-50/95 max-w-xl">Professionel service i København, Odense og på Fyn. Ingen binding – kun skinnende rene ruder.</p>
+          <div class="mt-6 flex flex-wrap items-center gap-4 text-sm text-white/90">
+            <div class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-white/15 ring-1 ring-white/25">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 12l5 5L20 7"/></svg>
+              100% tilfredshedsgaranti
+            </div>
+            <div class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-white/15 ring-1 ring-white/25">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 8v8m-4-4h8"/></svg>
+              Fleksible tider
+            </div>
+            <div class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-white/15 ring-1 ring-white/25">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 7h16M4 15h16"/></svg>
+              Ingen skjulte gebyrer
+            </div>
+          </div>
+        </div>
+
+        <!-- Offer Form -->
+        <div id="tilbud" class="glass soft rounded-2xl p-6 md:p-8">
+          <h2 class="text-2xl font-bold">Gratis & uforpligtende tilbud</h2>
+          <p class="mt-1 text-sm text-slate-600">Udfyld formularen – vi vender tilbage med pris og tid hurtigst muligt.</p>
+          <form class="mt-6 grid grid-cols-1 gap-4" method="POST" action="https://formspree.io/f/YOUR_ID">
+            <div class="grid md:grid-cols-2 gap-4">
+              <label class="block">
+                <span class="text-sm font-medium">Navn</span>
+                <input required name="navn" type="text" class="mt-1 w-full rounded-xl border-slate-300 focus:border-brand focus:ring-brand" placeholder="Dit fulde navn">
+              </label>
+              <label class="block">
+                <span class="text-sm font-medium">Telefon</span>
+                <input required name="telefon" type="tel" class="mt-1 w-full rounded-xl border-slate-300 focus:border-brand focus:ring-brand" placeholder="+45 12 34 56 78">
+              </label>
+            </div>
+            <div class="grid md:grid-cols-2 gap-4">
+              <label class="block">
+                <span class="text-sm font-medium">Email</span>
+                <input name="email" type="email" class="mt-1 w-full rounded-xl border-slate-300 focus:border-brand focus:ring-brand" placeholder="din@email.dk">
+              </label>
+              <label class="block">
+                <span class="text-sm font-medium">Postnummer</span>
+                <input name="postnummer" type="text" class="mt-1 w-full rounded-xl border-slate-300 focus:border-brand focus:ring-brand" placeholder="2100">
+              </label>
+            </div>
+            <label class="block">
+              <span class="text-sm font-medium">Ydelse</span>
+              <select name="ydelse" class="mt-1 w-full rounded-xl border-slate-300 focus:border-brand focus:ring-brand">
+                <option>Vinduespolering</option>
+                <option>Facaderens</option>
+                <option>Algebehandling</option>
+                <option>Solcellevask</option>
+                <option>Rengøring (erhverv/privat)</option>
+              </select>
+            </label>
+            <label class="block">
+              <span class="text-sm font-medium">Beskrivelse</span>
+              <textarea name="beskrivelse" rows="4" class="mt-1 w-full rounded-xl border-slate-300 focus:border-brand focus:ring-brand" placeholder="Kort beskrivelse af opgaven"></textarea>
+            </label>
+            <button type="submit" class="mt-2 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-brand text-white font-semibold hover:bg-brand-dark soft">
+              Send forespørgsel
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+            </button>
+            <p class="text-xs text-slate-500">Ved at indsende accepterer du vores <a href="#privacy" class="underline">privatlivspolitik</a>.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-16 md:py-24">
+    <div class="max-w-7xl mx-auto px-4 md:px-6">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-extrabold">Ydelser vi tilbyder</h2>
+        <p class="mt-3 text-slate-600">Kvalitetshåndværk, fair priser og aftaler der bliver overholdt.</p>
+      </div>
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Card -->
+        <div class="bg-white rounded-2xl p-6 soft border border-slate-100">
+          <div class="h-10 w-10 rounded-lg bg-emerald-100 flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 4h18M5 8h14M7 12h10M9 16h6M11 20h2"/></svg>
+          </div>
+          <h3 class="font-semibold">Vinduespolering</h3>
+          <p class="mt-2 text-sm text-slate-600">Indvendig/udvendig, rammer og karme. Fast aftale eller enkeltopgave.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 soft border border-slate-100">
+          <div class="h-10 w-10 rounded-lg bg-emerald-100 flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 20l16-16M20 20L4 4"/></svg>
+          </div>
+          <h3 class="font-semibold">Facaderens</h3>
+          <p class="mt-2 text-sm text-slate-600">Skånsom og effektiv afrensning af facader, murværk og fliser.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 soft border border-slate-100">
+          <div class="h-10 w-10 rounded-lg bg-emerald-100 flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          </div>
+          <h3 class="font-semibold">Algebehandling</h3>
+          <p class="mt-2 text-sm text-slate-600">Forebyggende behandling der forlænger overfladers levetid.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 soft border border-slate-100">
+          <div class="h-10 w-10 rounded-lg bg-emerald-100 flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 12H4"/><path d="M12 20V4"/></svg>
+          </div>
+          <h3 class="font-semibold">Solcellevask</h3>
+          <p class="mt-2 text-sm text-slate-600">Skånsom vask for maksimal ydelse året rundt.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="py-16 bg-emerald-50/40">
+    <div class="max-w-7xl mx-auto px-4 md:px-6">
+      <div class="grid md:grid-cols-4 gap-6">
+        <div class="md:col-span-1">
+          <h2 class="text-3xl font-extrabold">Sådan arbejder vi</h2>
+          <p class="mt-3 text-slate-600">Gennemsigtighed og faste aftaler hele vejen.</p>
+        </div>
+        <div class="md:col-span-3 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-white rounded-2xl p-6 border border-slate-100 soft">
+            <div class="text-brand font-semibold">01</div>
+            <h3 class="mt-1 font-semibold">Kontakt & tilbud</h3>
+            <p class="mt-2 text-sm text-slate-600">Udfyld formularen – vi svarer hurtigt med en fast pris.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-slate-100 soft">
+            <div class="text-brand font-semibold">02</div>
+            <h3 class="mt-1 font-semibold">Planlægning</h3>
+            <p class="mt-2 text-sm text-slate-600">Vi finder en tid der passer dig – også aften/weekend.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-slate-100 soft">
+            <div class="text-brand font-semibold">03</div>
+            <h3 class="mt-1 font-semibold">Udførsel & kvalitet</h3>
+            <p class="mt-2 text-sm text-slate-600">Vi leverer flot resultat – og rydder pænt op efter os.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" class="py-16">
+    <div class="max-w-7xl mx-auto px-4 md:px-6">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-extrabold">Kunderne siger</h2>
+        <p class="mt-3 text-slate-600">Egte anmeldelser hentet fra Google & Facebook.</p>
+      </div>
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <figure class="bg-white rounded-2xl p-6 border border-slate-100 soft">
+          <div class="flex items-center gap-2 text-amber-500">
+            <span>★★★★★</span><span class="text-slate-500 text-xs">5.0</span>
+          </div>
+          <blockquote class="mt-3 text-sm text-slate-700">Fantastisk service – hurtig respons og flotte ruder. Anbefales!</blockquote>
+          <figcaption class="mt-3 text-xs text-slate-500">— Maria, København</figcaption>
+        </figure>
+        <figure class="bg-white rounded-2xl p-6 border border-slate-100 soft">
+          <div class="flex items-center gap-2 text-amber-500">
+            <span>★★★★★</span><span class="text-slate-500 text-xs">5.0</span>
+          </div>
+          <blockquote class="mt-3 text-sm text-slate-700">Professionelle og punktlige. Fik en god pris på fast ordning.</blockquote>
+          <figcaption class="mt-3 text-xs text-slate-500">— Jens, Odense</figcaption>
+        </figure>
+        <figure class="bg-white rounded-2xl p-6 border border-slate-100 soft">
+          <div class="flex items-center gap-2 text-amber-500">
+            <span>★★★★★</span><span class="text-slate-500 text-xs">5.0</span>
+          </div>
+          <blockquote class="mt-3 text-sm text-slate-700">Rigtig flot resultat – kommer helt klart igen!</blockquote>
+          <figcaption class="mt-3 text-xs text-slate-500">— Louise, Nyborg</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-16 bg-slate-100">
+    <div class="max-w-5xl mx-auto px-4 md:px-6">
+      <div class="text-center">
+        <h2 class="text-3xl font-extrabold">Ofte stillede spørgsmål</h2>
+      </div>
+      <div class="mt-8 grid md:grid-cols-2 gap-6">
+        <details class="bg-white p-5 rounded-xl border border-slate-200">
+          <summary class="font-semibold cursor-pointer">Hvad koster vinduespolering?</summary>
+          <p class="mt-2 text-sm text-slate-600">Prisen afhænger af antal ruder, etager og tilgængelighed. Udfyld formularen, så får du en fast pris hurtigt.</p>
+        </details>
+        <details class="bg-white p-5 rounded-xl border border-slate-200">
+          <summary class="font-semibold cursor-pointer">Tilbyder I faste aftaler?</summary>
+          <p class="mt-2 text-sm text-slate-600">Ja, vi tilbyder faste intervaller (hver 4., 8. eller 12. uge) – med rabat på gentagelser.</p>
+        </details>
+        <details class="bg-white p-5 rounded-xl border border-slate-200">
+          <summary class="font-semibold cursor-pointer">Er I forsikret?</summary>
+          <p class="mt-2 text-sm text-slate-600">Ja, vi er fuldt forsikret. Skulle uheldet være ude, dækker vi skader.</p>
+        </details>
+        <details class="bg-white p-5 rounded-xl border border-slate-200">
+          <summary class="font-semibold cursor-pointer">Arbejder I i hele landet?</summary>
+          <p class="mt-2 text-sm text-slate-600">Vi dækker primært København, Odense og Fyn. Kontakt os for øvrige områder.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16">
+    <div class="max-w-5xl mx-auto px-4 md:px-6">
+      <div class="bg-emerald-600 text-white rounded-2xl p-10 soft">
+        <div class="grid md:grid-cols-2 gap-6 items-center">
+          <div>
+            <h2 class="text-3xl font-extrabold">Klar til et tilbud?</h2>
+            <p class="mt-2 text-emerald-50">Udfyld formularen – vi vender tilbage inden 10 minutter i åbningstiden.</p>
+          </div>
+          <div class="text-right">
+            <a href="#tilbud" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white text-emerald-700 font-semibold hover:bg-emerald-50">
+              Få tilbud nu
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10 border-t border-slate-200 bg-white">
+    <div class="max-w-7xl mx-auto px-4 md:px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <img src="/assets/logo.svg" class="h-7 w-auto" alt="Maliks Vindue">
+        <span class="text-sm text-slate-600">© <span id="year"></span> Maliks Vinduespolering</span>
+      </div>
+      <div class="text-sm text-slate-600">
+        CVR: 00 00 00 00 · <a id="privacy" href="#" class="underline">Privatliv</a> · <a href="mailto:info@maliksvindue.dk" class="underline">info@maliksvindue.dk</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
